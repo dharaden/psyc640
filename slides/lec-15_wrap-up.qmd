@@ -1,0 +1,421 @@
+---
+title: "Week 15: wRapping Up"
+subtitle: "Date: December 3, 2026"
+footer:  "[course-website](https://dharaden.github.io/psyc640/)"
+logo: "images/640_hex.png"
+format:
+  revealjs:
+    theme: [default, brand, clean.scss]
+    multiplex: false
+    transition: fade
+    slide-number: true
+    incremental: false
+    chalkboard: true
+    overview: false
+    scrollable: true
+    code-line-numbers: true
+    auto-stretch: false
+editor: visual
+---
+
+## ☕ Grab a hot chocolate
+
+While I shuffle the projects, grab some hot cocoa and chill 🧊
+
+::: callout-important
+**Is your project uploaded?** One zip file with in the **M4 Project Zip** folder on myCourses. If not, you have **5 minutes**.
+:::
+
+------------------------------------------------------------------------
+
+## Still need to upload? 📦 (5 minutes)
+
+**One partner only.**
+
+1.  Make a **copy** of your project folder. In the copy, **delete `data/holdout.csv`**. Make sure `memo.docx` is there.
+2.  **Zip the whole folder**, not the files inside it.
+    - **Mac:** right-click the folder \> **Compress**
+    - **Windows 11:** right-click \> **Compress to ZIP file**
+    - **Windows 10:** right-click \> **Send to \> Compressed (zipped) folder**
+3.  **myCourses \> Assignments \> M4 - Reproducibility Swap;** upload the `.zip` and click **Submit**.
+
+::: callout-note
+No names in any file. Wrong file? Upload again and I'll use the newest one.
+:::
+
+------------------------------------------------------------------------
+
+## Today...
+
+**The last class! 🎉**
+
+- 🔁 **M4 Reproducibility Swap**: does your project run on someone else's machine?
+- 🔍 **Debrief**: what broke, and why
+- 🛠️ **Fix-it lab**: start fixing your own project while I'm here to help
+- 🧠 **What They Forgot to Teach You**: RStudio and R habits for the rest of grad school
+- 📊 **Stats to take with you**
+
+. . .
+
+::: callout-tip
+## The plan for class
+
+|                                |          |
+|--------------------------------|----------|
+| ☕ Hot chocolate + shuffle     | \~12 min |
+| 🔁 Reproducibility swap        | \~50 min |
+| ☕ Break (refills!)            | 10 min   |
+| 🔍 Debrief                     | \~20 min |
+| 🛠️ Fix-it lab                  | \~40 min |
+| 🧠 What They Forgot + 📊 Stats | \~25 min |
+| 🗂️ Index cards                 | \~10 min |
+:::
+
+# Part 1: The Swap 🔁
+
+------------------------------------------------------------------------
+
+## M4 Reproducibility Swap
+
+1.  Find your code on the **handout** (posted on myCourses), then download `R-xx.zip`.
+2.  Unzip it. Open the `.Rproj` file. **Restart R** before you do anything.
+3.  Download the <a href="../files/handouts/M4_swap_report.docx" download="M4_swap_report.docx">M4 Swap Report (.docx)</a> and work through it:
+
+|                               |           |
+|-------------------------------|-----------|
+| Setup and structure           | 5 min     |
+| Render                        | 20 min    |
+| Log every problem             | as you go |
+| Numbers check vs. `memo.docx` | 10 min    |
+| Summary                       | 5 min     |
+
+4.  Submit your report to the **M4 Swap Report** folder on myCourses.
+
+------------------------------------------------------------------------
+
+## The rules
+
+::: callout-warning
+- **Record the problem *before* you fix it.** What broke, which file, which line, and a suggested fix.
+- **No help** from the authors, and **no AI tools**. The point is to find the problems, not hide them.
+- Did it render on the **first try**? Do the **numbers match** the memo? Both go on the report.
+:::
+
+. . .
+
+You are not grading your classmate. You're doing what a reviewer, a new lab member, or **you in two years** would do with these files.
+
+# ☕ Break
+
+Refill your hot chocolate. Back in 10.
+
+# Part 2: What Broke? 🔍
+
+------------------------------------------------------------------------
+
+## The tally
+
+Hands up:
+
+|                               | Count |
+|-------------------------------|-------|
+| Rendered on the **first try** |       |
+| Rendered **after fixes**      |       |
+| **Never** rendered            |       |
+| Numbers **matched** the memo  |       |
+
+. . .
+
+Now: what broke? Call it out and I'll write it on the board.
+
+------------------------------------------------------------------------
+
+## The five ways projects break
+
+| What broke | Why | The fix |
+|------------------------|------------------------|------------------------|
+| 📁 **Paths** | `setwd()` or `C:/Users/me/...` only exists on your machine | `.Rproj` + `here()` |
+| 📦 **Packages** | It was loaded in your session, not in the file | Every `library()` call at the top of the file; `renv` |
+| 👻 **Ghost objects** | Something in your Environment that no code creates | Restart R; never save `.RData` |
+| 🔢 **Order** | `memo.qmd` needs a file that `wrangle.qmd` makes | Document the order in the README; render from scratch |
+| 🗂️ **Data** | Renamed, moved, or never included | Raw data is read-only; code makes everything else |
+
+. . .
+
+::: callout-note
+Almost none of these are statistics problems. They're **workflow** problems, and workflow is learnable.
+:::
+
+# Part 3: Fix-It Lab 🛠️
+
+------------------------------------------------------------------------
+
+## Fix your own project
+
+1.  Read the swap report on **your** project.
+2.  Fix one problem at a time. Restart R and re-render after each fix.
+3.  Add each fix to the **post-swap fixes** list in your `README.md`.
+4.  Think it works? Ask a neighbor to **render it on their machine**.
+
+. . .
+
+::: callout-important
+## Due Friday 12/11 at 11:59 pm
+
+📁 **Final package**, including the README fix list. Every problem you fix by then earns back partial credit on "renders on your partner's machine."
+:::
+
+# Part 4: What They Forgot to Teach You 🧠
+
+Subtitle: Things I mentioned at the beginning when you were overwhelmed about R 🏴‍☠️
+
+------------------------------------------------------------------------
+
+## Change these settings today
+
+**Tools \> Global Options \> General**
+
+- ❌ Uncheck **"Restore .RData into workspace at startup"**
+- ❌ Set **"Save workspace to .RData on exit"** to **Never**
+
+. . .
+
+Why? Every ghost object from today's swap came from a workspace that remembered things the code didn't create. Your **code** is the real record of your analysis, not your Environment pane.
+
+. . .
+
+**While you're there (optional but nice):**
+
+- **Code \> Display:** turn on **rainbow parentheses** 🌈
+- **Code \> Editing:** **"Use native pipe operator, \|\>"** if you want `Ctrl/Cmd + Shift + M` to insert `|>`; Or switch it off to use the `magrittr` pipe (`%>%`) that we've been using
+- **Appearance:** pick a theme you can look at for 4 hours
+  - Or if you are feeling fun, try loading up a different theme (<https://dieghernan.github.io/rstudiothemes/articles/rstudiothemes.html>)
+
+------------------------------------------------------------------------
+
+## Restart R. Often.
+
+`Ctrl/Cmd + Shift + F10` (or **Session \> Restart R**)
+
+. . .
+
+- If your code only works **without** restarting, it doesn't work.
+- Restart, then run the whole file top to bottom. If it breaks, you just found the problem before your advisor (or a reviewer) did.
+- Good habit: restart before you walk away from your computer.
+
+------------------------------------------------------------------------
+
+## Keyboard shortcuts that save hours ⌨️
+
+| Do this                   | Windows                | Mac                    |
+|------------------------|------------------------|------------------------|
+| Run line / selection      | `Ctrl + Enter`         | `Cmd + Return`         |
+| Run the whole chunk       | `Ctrl + Shift + Enter` | `Cmd + Shift + Return` |
+| Insert a code chunk       | `Ctrl + Alt + I`       | `Cmd + Option + I`     |
+| Pipe `%>%` / `|>`         | `Ctrl + Shift + M`     | `Cmd + Shift + M`      |
+| Assignment `<-`           | `Alt + -`              | `Option + -`           |
+| Comment / uncomment lines | `Ctrl + Shift + C`     | `Cmd + Shift + C`      |
+| Render the document       | `Ctrl + Shift + K`     | `Cmd + Shift + K`      |
+| Restart R                 | `Ctrl + Shift + F10`   | `Cmd + Shift + F10`    |
+| Clear the console         | `Ctrl + L`             | `Ctrl + L`             |
+
+`Alt/Option + Shift + K` shows **all** the shortcuts.
+
+------------------------------------------------------------------------
+
+## A few more shortcuts ✨
+
+| Do this | Windows | Mac |
+|------------------------|------------------------|------------------------|
+| Search **every** RStudio command | `Ctrl + Shift + P` | `Cmd + Shift + P` |
+| Jump to any file or function | `Ctrl + .` | `Ctrl + .` |
+| Find across **all files** in the project | `Ctrl + Shift + F` | `Cmd + Shift + F` |
+| Reformat messy code | `Ctrl + Shift + A` | `Cmd + Shift + A` |
+| Fix indentation | `Ctrl + I` | `Cmd + I` |
+| Rename a variable everywhere in scope | `Ctrl + Alt + Shift + M` | `Cmd + Option + Shift + M` |
+| Multiple cursors | `Ctrl + Alt + ↑/↓` | `Ctrl + Option + ↑/↓` |
+| Move a line up/down | `Alt + ↑/↓` | `Option + ↑/↓` |
+| Move between panes | `Alt + 1` and `Alt + 2` | `Ctrl + 1`  and `Ctrl + 2` |
+| Toggle the Quarto visual editor | `Ctrl + Shift + F4` | `Cmd + Shift + F4` |
+
+------------------------------------------------------------------------
+
+## Organize long scripts
+
+Any comment that ends in four or more dashes becomes a **section**:
+
+``` r
+# Load and clean ----
+
+# Descriptives ----
+
+# Models ----
+```
+
+. . .
+
+- `Ctrl/Cmd + Shift + R` inserts one for you
+- `Ctrl/Cmd + Shift + O` opens the **outline** so you can jump between sections
+- In Quarto, the `##` headings do the same thing
+
+------------------------------------------------------------------------
+
+## One project per question 📁
+
+You've done this all semester. Keep doing it for your projects.
+
+- Every project gets its own folder and `.Rproj` file. **File \> Recent Projects** to switch.
+- Paths come from `here()`, never `setwd()` and never `C:/Users/...`
+- `data/raw/` is **read-only**. Code makes everything else.
+- Name files so they sort: `01_wrangle.qmd`, `02_models.qmd`, `2026-12-03_notes.md`. No spaces.
+
+. . .
+
+::: callout-tip
+**The test:** could you zip the folder, send it to someone, and have it run? You just did that test today.
+:::
+
+------------------------------------------------------------------------
+
+## Future you will thank you: `renv`
+
+Packages update. Code that ran in 2026 may not run in 2028.
+
+<https://rstudio.github.io/renv/>
+
+``` r
+renv::init()      # once, at the start of a project
+renv::snapshot()  # after you install or update packages
+renv::restore()   # on a new machine: install the exact versions
+```
+
+. . .
+
+- Creates a `renv.lock` file that lists every package version.
+- This course website uses it. That's why it still builds.
+- At minimum: put `sessionInfo()` at the end of your analysis file.
+
+------------------------------------------------------------------------
+
+## Getting help (from people *or* AI) 🆘
+
+The fastest way to get help is a **reprex**: a minimal, reproducible example.
+
+``` r
+install.packages("reprex")
+
+# Copy the smallest code that shows the problem, then run:
+reprex::reprex()
+# The code and its output are now on your clipboard, ready to paste
+```
+
+. . .
+
+- Small, made-up data (or a built-in dataset like `mtcars`)
+- Only the packages you need
+- Making the reprex often solves the problem before you send it 😅
+
+. . .
+
+Where to ask: your lab, [Posit Community](https://forum.posit.co/){target="_blank"}, Stack Overflow, or an AI tool. A reprex makes **all** of them better at helping you.
+
+------------------------------------------------------------------------
+
+## When something breaks 🐛
+
+- **Read the error message.** Really read it. Then search it in quotes.
+- `traceback()`: which function call actually failed?
+- Run the code **one line at a time** and look at the object after each step.
+- `glimpse()` the data. Half of errors are a column that isn't the type you think it is.
+- Run `library(tidyverse)` **after** other packages, or say which one you mean: `dplyr::select()`
+
+. . .
+
+::: callout-note
+Every R user still gets errors. The experts just recognize them faster.
+:::
+
+------------------------------------------------------------------------
+
+## Version control 🌱
+
+You've seen me push this website to GitHub all semester.
+
+- **Git** keeps every version of your project. No more `thesis_FINAL_v3_really.docx`.
+- RStudio has a **Git pane** built in once a project uses Git.
+- Start here: [Happy Git and GitHub for the useR](https://happygitwithr.com/){target="_blank"}
+
+. . .
+
+You don't need it today. You'll want it before your thesis.
+
+# Part 5: Stats to Take With You 📊
+
+------------------------------------------------------------------------
+
+## Five things to remember
+
+1.  **Plot your data before you model it.** Every model this semester started with a picture.
+2.  **Report effect sizes and confidence intervals,** not just whether *p* \< .05.
+3.  **Decide before you look.** That's why you had a holdout set. Preregistration is the same idea.
+4.  **Write down your choices.** Every analysis is a path through a garden of forking paths.
+5.  **Talk to a statistician *before* you collect data,** not after.
+
+------------------------------------------------------------------------
+
+## Three words that aren't the same
+
+|   | Same data? | Same code? | Example |
+|------------------|------------------|------------------|------------------|
+| **Reproducible** | ✅ | ✅ | Today's swap |
+| **Robust** | ✅ | different defensible choices | Does it hold with a different covariate set? |
+| **Replicable** | new sample | ✅ | Does it hold in your holdout? In the next study? |
+
+. . .
+
+Today you tested the **first** one. It's the easiest one, and it's the one most published papers still fail.
+
+------------------------------------------------------------------------
+
+## Where to keep learning 📚
+
+- [What They Forgot to Teach You About R](https://rstats.wtf/){target="_blank"}: the source for much of today
+- [R for Data Science (2e)](https://r4ds.hadley.nz/){target="_blank"}: the wrangling and viz reference
+- [Quarto Guide](https://quarto.org/docs/guide/){target="_blank"}: manuscripts, slides, websites
+- [Happy Git and GitHub for the useR](https://happygitwithr.com/){target="_blank"}
+- [Modern Statistics with R](https://www.modernstatisticswithr.com/){target="_blank"} and [Regression and Other Stories](https://users.aalto.fi/~ave/ROS.pdf){target="_blank"}
+- [Big Book of R](https://www.bigbookofr.com/){target="_blank"}: a book for almost anything
+- [#TidyTuesday](https://github.com/rfordatascience/tidytuesday){target="_blank"}: a new dataset every week for practice
+
+# Part 6: One Last Thing 🗂️
+
+------------------------------------------------------------------------
+
+## Your index card
+
+Write down **one habit from this course** that you'll use in future projects.
+
+. . .
+
+Be specific:
+
+- ❌ "Be more reproducible"
+- ✅ "Restart R and render from scratch before I send anything to my advisor"
+
+. . .
+
+Keep it somewhere you'll see it.
+
+------------------------------------------------------------------------
+
+## Thank you! ☕
+
+You started this semester with `install.packages()`.
+
+You're ending it by handing your full analysis to a stranger and having it **run**.
+
+. . .
+
+**📁 Final package due Friday 12/11 at 11:59 pm**
+
+My door (and email) stays open. Good luck with the rest of grad school! 🎓

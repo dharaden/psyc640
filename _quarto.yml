@@ -22,6 +22,7 @@ project:
     - weeks/week-11.qmd
     - weeks/week-12.qmd
     - weeks/week-13.qmd
+    - weeks/week-15.qmd
     - labs/lab-01_introduction.qmd
     - labs/lab-02_data-workflow.qmd
     - labs/lab-03_data-wrangling.qmd
@@ -69,6 +70,7 @@ project:
     - slides/lec-11_missing-models.qmd
     - slides/lec-12_logistic-reg.qmd
     - slides/lec-13_mixed-models.qmd
+    - slides/lec-15_wrap-up.qmd
   
     
     
@@ -145,9 +147,8 @@ website:
             text: "Week 12 - Logistic Reg."
           - href: weeks/week-13.qmd
             text: "Week 13 - Mixed/Multilevel Models"
-         # - text: "Week 14 - NO CLASS"
-          # - href: weeks/week-15.qmd
-            # text: "Week 15 - Wrapping Up"
+          - href: weeks/week-15.qmd
+            text: "Week 15 - wRapping Up"
       - section: "Labs"
         contents:
           - href: labs/lab-01_introduction.qmd

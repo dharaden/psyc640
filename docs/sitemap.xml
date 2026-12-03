@@ -1,100 +1,104 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-13_mixed-models.html</loc>
-    <lastmod>2026-11-19T14:59:31.007Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-15_wrap-up.html</loc>
+    <lastmod>2026-12-03T03:58:49.277Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-11_missing-models.html</loc>
-    <lastmod>2026-11-05T12:46:54.863Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-12_logistic-reg.html</loc>
+    <lastmod>2026-11-12T14:33:41.210Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-09_interactions_JAMOVI.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-10_diagnostics.html</loc>
+    <lastmod>2026-10-29T12:16:52.703Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-09_interactions.html</loc>
+    <lastmod>2026-10-22T11:49:03.620Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-08_multiple-reg.html</loc>
+    <lastmod>2026-10-21T19:18:22.046Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-07_fit.html</loc>
     <lastmod>2026-10-14T23:37:32.680Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-08_multiple-reg_JAMOVI.html</loc>
-    <lastmod>2026-10-14T23:37:32.680Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-07_fit_JAMOVI.html</loc>
-    <lastmod>2026-10-14T23:37:32.680Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-06_groups_JAMOVI.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-06_groups.html</loc>
     <lastmod>2026-10-14T23:37:32.679Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-05_regression_JAMOVI.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-05_regression.html</loc>
     <lastmod>2026-10-14T23:37:32.679Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-04_design-inference.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-03_desc-viz_JAMOVI.html</loc>
+    <lastmod>2026-10-14T23:37:32.641Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-03_wrangle.html</loc>
     <lastmod>2026-10-14T23:37:32.676Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-03_desc-viz.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-01_syl.html</loc>
     <lastmod>2026-10-14T23:37:32.641Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-02_background.html</loc>
-    <lastmod>2026-10-14T23:37:32.641Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk12_logistic.html</loc>
+    <lastmod>2026-11-12T01:32:01.171Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk13_mixed-models.html</loc>
-    <lastmod>2026-11-19T03:40:17.557Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk10_holds-up.html</loc>
+    <lastmod>2026-10-29T11:58:48.310Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk11_missing-models.html</loc>
-    <lastmod>2026-11-05T12:45:34.790Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk8_multiple-reg.html</loc>
+    <lastmod>2026-10-19T14:46:16.991Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk9_reproducibility.html</loc>
-    <lastmod>2026-10-29T11:44:09.806Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk7_fit.html</loc>
-    <lastmod>2026-10-14T23:37:32.526Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk5_linear-model.html</loc>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk6_groups.html</loc>
     <lastmod>2026-10-14T23:37:32.525Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk4_beg-inf.html</loc>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk4_inference-machine.html</loc>
     <lastmod>2026-10-14T23:37:32.525Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk2_tidy-intro.html</loc>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk3_desc-viz.html</loc>
     <lastmod>2026-10-14T23:37:32.525Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-11_logistic.html</loc>
-    <lastmod>2026-11-12T01:32:01.348Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/day1.html</loc>
+    <lastmod>2026-10-14T23:37:32.525Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/final-proj.html</loc>
-    <lastmod>2026-11-12T14:33:41.231Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-10_missing-blocks_1.html</loc>
+    <lastmod>2026-11-05T12:54:37.295Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/midterm-project.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-09_groups-slopes.html</loc>
+    <lastmod>2026-10-29T11:32:30.678Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-08_model-fit.html</loc>
     <lastmod>2026-10-14T23:37:32.585Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-07_comparing-groups.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-06_reading-the-line.html</loc>
     <lastmod>2026-10-14T23:37:32.585Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-05_two-tests-one-line.html</loc>
-    <lastmod>2026-10-14T23:37:32.585Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-03_data-wrangling.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-04_describe-viz.html</loc>
     <lastmod>2026-10-14T23:37:32.584Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-01_introduction.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-02_data-workflow.html</loc>
     <lastmod>2026-10-14T23:37:32.584Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/weeks/week-15.html</loc>
+    <lastmod>2026-12-03T03:44:12.513Z</lastmod>
   </url>
   <url>
     <loc>https://dharaden.github.io/psyc640/weeks/week-12.html</loc>
@@ -134,7 +138,7 @@
   </url>
   <url>
     <loc>https://dharaden.github.io/psyc640/index.html</loc>
-    <lastmod>2026-10-31T14:26:35.317Z</lastmod>
+    <lastmod>2026-12-03T01:40:56.559Z</lastmod>
   </url>
   <url>
     <loc>https://dharaden.github.io/psyc640/course-overview.html</loc>
@@ -177,95 +181,99 @@
     <lastmod>2026-11-19T01:51:36.892Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-02_data-workflow.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-01_introduction.html</loc>
     <lastmod>2026-10-14T23:37:32.584Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-04_describe-viz.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-03_data-wrangling.html</loc>
     <lastmod>2026-10-14T23:37:32.584Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-06_reading-the-line.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-05_two-tests-one-line.html</loc>
     <lastmod>2026-10-14T23:37:32.585Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-08_model-fit.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-07_comparing-groups.html</loc>
     <lastmod>2026-10-14T23:37:32.585Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-09_groups-slopes.html</loc>
-    <lastmod>2026-10-29T11:32:30.678Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/labs/midterm-project.html</loc>
+    <lastmod>2026-10-14T23:37:32.585Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/labs/lab-10_missing-blocks_1.html</loc>
-    <lastmod>2026-11-05T12:54:37.295Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/labs/final-proj.html</loc>
+    <lastmod>2026-11-12T14:33:41.231Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/day1.html</loc>
+    <loc>https://dharaden.github.io/psyc640/labs/lab-11_logistic.html</loc>
+    <lastmod>2026-11-12T01:32:01.348Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk2_tidy-intro.html</loc>
     <lastmod>2026-10-14T23:37:32.525Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk3_desc-viz.html</loc>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk4_beg-inf.html</loc>
     <lastmod>2026-10-14T23:37:32.525Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk4_inference-machine.html</loc>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk5_linear-model.html</loc>
     <lastmod>2026-10-14T23:37:32.525Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk6_groups.html</loc>
-    <lastmod>2026-10-14T23:37:32.525Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk7_fit.html</loc>
+    <lastmod>2026-10-14T23:37:32.526Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk8_multiple-reg.html</loc>
-    <lastmod>2026-10-19T14:46:16.991Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk9_reproducibility.html</loc>
+    <lastmod>2026-10-29T11:44:09.806Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk10_holds-up.html</loc>
-    <lastmod>2026-10-29T11:58:48.310Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk11_missing-models.html</loc>
+    <lastmod>2026-11-05T12:45:34.790Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/class-activities/wk12_logistic.html</loc>
-    <lastmod>2026-11-12T01:32:01.171Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/class-activities/wk13_mixed-models.html</loc>
+    <lastmod>2026-11-19T03:40:17.557Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-01_syl.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-02_background.html</loc>
     <lastmod>2026-10-14T23:37:32.641Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-03_wrangle.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-03_desc-viz.html</loc>
+    <lastmod>2026-10-14T23:37:32.641Z</lastmod>
+  </url>
+  <url>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-04_design-inference.html</loc>
     <lastmod>2026-10-14T23:37:32.676Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-03_desc-viz_JAMOVI.html</loc>
-    <lastmod>2026-10-14T23:37:32.641Z</lastmod>
-  </url>
-  <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-05_regression.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-05_regression_JAMOVI.html</loc>
     <lastmod>2026-10-14T23:37:32.679Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-06_groups.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-06_groups_JAMOVI.html</loc>
     <lastmod>2026-10-14T23:37:32.679Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-07_fit.html</loc>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-07_fit_JAMOVI.html</loc>
     <lastmod>2026-10-14T23:37:32.680Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-08_multiple-reg.html</loc>
-    <lastmod>2026-10-21T19:18:22.046Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-08_multiple-reg_JAMOVI.html</loc>
+    <lastmod>2026-10-14T23:37:32.680Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-09_interactions.html</loc>
-    <lastmod>2026-10-22T11:49:03.620Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-09_interactions_JAMOVI.html</loc>
+    <lastmod>2026-10-14T23:37:32.680Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-10_diagnostics.html</loc>
-    <lastmod>2026-10-29T12:16:52.703Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-11_missing-models.html</loc>
+    <lastmod>2026-11-05T12:46:54.863Z</lastmod>
   </url>
   <url>
-    <loc>https://dharaden.github.io/psyc640/slides/lec-12_logistic-reg.html</loc>
-    <lastmod>2026-11-12T14:33:41.210Z</lastmod>
+    <loc>https://dharaden.github.io/psyc640/slides/lec-13_mixed-models.html</loc>
+    <lastmod>2026-11-19T14:59:31.007Z</lastmod>
   </url>
 </urlset>

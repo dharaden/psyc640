@@ -1,45 +1,128 @@
 ---
-title: "Week 15 - Having R Work for You: wRapping up"
+title: "Week 15 - wRapping Up"
 editor: visual
 ---
 
-We are almost at the end of the course! This week, we will be focusing on some random things related to R that could make things easier. Plus, there will be time for working on your final project, helping your peers and "office hours".
+# The Last Class 🎉
 
-## Data for Today
+Today is the test of everything we've built this semester: does your project run on **someone else's machine**? We'll do the **M4 Reproducibility Swap**, talk about what broke and why, and give you time to start fixing your own project while I'm here to help. We'll finish with **What They Forgot to Teach You**: RStudio settings, shortcuts, and habits to take into the rest of grad school.
 
-We may have a demo of a workflow. In that case, we will be able to pick some data from this website below. I think the DASS (Depression, Anxiety and Stress Scale) dataset would be a good candidate.
+☕ **Hot chocolate is on me.** Grab a cup when you come in.
 
-[Open Source Psychometrics Project](https://openpsychometrics.org/_rawdata/){target="_parent"}
+## How to Upload Your Project Zip 📦
 
-Here is the RMD file that I worked on in class today for you to review if needed
+### 1. Get the folder ready
 
--   <a href="../files/_lab-rmd/DASS_data.Rmd" download="DASS_data.Rmd">Download DASS File from Class</a>
+- Your folder matches the template exactly: `README.md`, `.Rproj`, `split.qmd`, `wrangle.qmd`, `memo.qmd`, `references.bib`, `holdout_checksum.txt`, `data/raw/`, `data/explore.csv`. Don't rename, move, or add top-level folders.
 
-## Rando CalRissian
+- **Restart R** (`Ctrl/Cmd + Shift + F10`), render `wrangle.qmd`, then render `memo.qmd` to **Word**. Leave `memo.docx` in the folder. Your swap partner checks their numbers against it.
+
+- **Delete `data/holdout.csv`** from the folder you're about to zip.
+
+- **No names** anywhere in the files: not in the YAML, the README, comments, or file names. That includes nicknames and initials.
+
+::: callout-tip
+Copy the whole project folder first, then delete `data/holdout.csv` from the **copy** and zip the copy.
+:::
+
+### 2. Zip the whole folder
+
+Zip the **project folder itself**, not the files inside it. When someone unzips it, they should get one folder with everything inside.
+
+::: panel-tabset
+## Mac
+
+1.  Close RStudio.
+2.  In **Finder**, find your project folder (the one that contains your `.Rproj` file).
+3.  Right-click (or Control-click) the folder, then choose **Compress "*folder name*"**.
+4.  A `.zip` file with the same name appears next to the folder.
+
+## Windows
+
+1.  Close RStudio.
+2.  In **File Explorer**, find your project folder (the one that contains your `.Rproj` file).
+3.  Right-click the folder.
+    - **Windows 11:** choose **Compress to ZIP file**.
+    - **Windows 10:** choose **Send to \> Compressed (zipped) folder**.
+4.  A `.zip` file with the same name appears next to the folder.
+:::
+
+### 3. Upload to myCourses
+
+1.  Go to **myCourses \> PSYC 640 \> Assignments \> M4 - Reproducibility Swap**
+2.  Upload your **one** `.zip` file. Don't upload loose `.qmd` or `.csv` files.
+3.  Click **Submit**, and make sure you see the confirmation.
+
+::: callout-note
+Uploaded the wrong thing? Just upload again. I'll use your **newest** submission.
+:::
+
+**Deadline: the beginning part of class on Thursday 12/3.**
+
+## Prepare
+
+- 📖[Chapter 18 - ST](https://statsthinking21.github.io/statsthinking21-core-site/){target="_blank"}
+
+- 🧭 Skim the [M4 section of the Final Project](../labs/final-proj.qmd){target="_blank"} so you know what the swap report asks for.
+
+## Slides
+
+[💻 wRapping Up](../slides/lec-15_wrap-up.html){target="_blank"}
+
+## Plan for Class
+
+|                                    |          |
+|------------------------------------|----------|
+| ☕ Hot chocolate + project shuffle | \~12 min |
+| 🔁 M4 Reproducibility Swap         | \~50 min |
+| ☕ Break                           | 10 min   |
+| 🔍 Debrief: what broke?            | \~20 min |
+| 🛠️ Fix-it lab                      | \~40 min |
+| 🧠 What They Forgot + 📊 Stats     | \~25 min |
+| 🗂️ Index cards                     | \~10 min |
+
+## In-Class Activity
+
+🔁 **M4 Reproducibility Swap**
+
+- The handout (your swap code) and the project zips will be posted on this [Google Drive folder](https://drive.google.com/drive/folders/1ZIgHBLkWEw-q96LGbpbhaCX-Djtgt_8g?usp=sharing){target="_blank"} at the start of class.
+- 📝 Download the <a href="../files/handouts/M4_swap_report.docx" download="M4_swap_report.docx">M4 Swap Report (.docx)</a>. Fill it in during the swap and submit it to the **M4 Swap Report** folder on myCourses before you leave.
+- No help from the authors and no AI tools. Record every problem *before* you try to fix it.
+
+## What They Forgot to Teach You 🧠
+
+The resources behind today's session, for when you need them later:
+
+[WTF-R: What They Forgot to Teach You About R](https://rstats.wtf/){target="_blank"}
+
+[RStudio Keyboard Shortcuts](https://docs.posit.co/ide/user/ide/reference/shortcuts.html){target="_blank"} (or press `Alt/Option + Shift + K` in RStudio)
+
+[reprex: Getting Help with Minimal Examples](https://reprex.tidyverse.org/){target="_blank"}
+
+[renv: Project Package Environments](https://rstudio.github.io/renv/){target="_blank"}
+
+[Happy Git and GitHub for the useR](https://happygitwithr.com/){target="_blank"}
+
+[R for Data Science (2e)](https://r4ds.hadley.nz/){target="_blank"}
+
+[Quarto Guide](https://quarto.org/docs/guide/){target="_blank"}
 
 [papaja: Reproducible APA Manuscripts in R](https://frederikaust.com/papaja_man/){target="_blank"}
-
-[WTF-R: What They Forgot to teach about R](https://rstats.wtf/){target="_blank"}
-
-[Definitive R Markdown Guide](https://bookdown.org/yihui/rmarkdown/){target="_blank"}
-
-[Shiny Apps](https://shiny.posit.co/){target="_blank"}
 
 [Big Book of R](https://www.bigbookofr.com/){target="_blank"}
 
 [Convenience Functions for Psych](https://rempsyc.remi-theriault.com/index.html){target="_blank"}
 
-## In-Class Help
+[#TidyTuesday](https://github.com/rfordatascience/tidytuesday){target="_blank"}: a new dataset every week to practice on
 
-📎Final Statistical Consulting ([Google Doc Template](https://docs.google.com/document/d/1psjFIgX7phBJGy0mb_p6BoB5nANgUDmRSiJHLwsfs5g/edit?usp=sharing){target="_blank"})
+## For Next Time...wait, there is no next time 😢
 
--   No need to turn in
+📁 **Final package**, due **Friday 12/11 at 11:59 pm**
 
-## For Next Time
+- Include your **post-swap fixes** list in your `README.md` (M4, 3 points).
+- Every swap problem you fix by 12/11 earns back partial credit on the initial "render's on another machine"
 
-Present your final project!
-
-Turn in the final paper
+🎓 Thank you for a great semester!
 
 <br><br>
 
