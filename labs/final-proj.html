@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-531ab40be231e983f479a7d12095733e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-f9de88c4c43b94dd019444bee9b4cb02.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-531ab40be231e983f479a7d12095733e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-45c9d92320384c9299945e7b6b2b46f3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-6c240ea9657344f1f64ced8088fd727e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-45c9d92320384c9299945e7b6b2b46f3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -394,6 +394,18 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Week 11 - Missing Data &amp; ModelBuilding</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../weeks/week-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 12 - Logistic Reg.</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../weeks/week-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Week 13 - Mixed/Multilevel Models</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
@@ -460,6 +472,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="../labs/lab-10_missing-blocks_1.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Lab 10 - Missing &amp; Building</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../labs/lab-11_logistic.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Lab 11 - Logistic Regression</span></a>
   </div>
 </li>
       </ul>
@@ -909,15 +927,55 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="m2-split-and-wrangle-sun-1115-35-points" class="level2">
 <h2 class="anchored" data-anchor-id="m2-split-and-wrangle-sun-1115-35-points">M2 — Split and wrangle (Sun 11/15, 35 points)</h2>
-<p><strong>Purpose:</strong> lock the holdout, then turn the raw 30% into an analytic dataset. For large public datasets this is usually the biggest job in the project.</p>
-<ol type="1">
-<li><strong>Split.</strong> Put the raw file in <code>data/raw/</code>, set the three settings lines in <code>split.qmd</code>, and render it <strong>before you look at any outcome variable</strong>. If each person has many rows, split by the ID column.</li>
-<li><strong>Timestamp.</strong> Publish a Zenodo record holding only <code>split.qmd</code> and <code>holdout_checksum.txt</code>, and copy the DOI into the README. The record’s date and DOI let anyone verify later that the holdout was never changed or re-drawn. Because the dataset is public, the checksum is a commitment, not proof that no one looked at the full data.</li>
-<li><strong>Audit.</strong> In <code>wrangle.qmd</code>, check every variable you’ll use for range, missing-data codes, and anything odd, and write up what you found.</li>
-<li><strong>Wrangle.</strong> Add whatever steps your data need, each under its own heading with a sentence on why. Depending on the dataset, that might mean recoding missing-data codes, exclusions (recording the n left after each one), joining files, aggregating trials to people, reverse scoring, scale scores with a missing-item rule, or labeled categories. The template’s Toolbox has code for each.</li>
-<li><strong>Required outputs.</strong> However you get there, <code>wrangle.qmd</code> must end with a participant-flow table, a check of every variable you created, the saved analytic dataset, and a codebook covering every raw and created variable.</li>
-</ol>
-<p><strong>Submit:</strong> the rendered <code>wrangle.qmd</code> and your Zenodo DOI.</p>
+<p><strong>Purpose.</strong> First, lock away the holdout (70%) so it stays untouched until the final analysis. Then turn your exploration sample (30%) into a clean analytic dataset. For large public datasets, this can be a big job</p>
+<p><strong>1. Split (split.qmd)</strong></p>
+<ul>
+<li><p>Put the raw data file in <code>data/raw/</code>.</p></li>
+<li><p>In split.qmd, fill in the three settings lines: file path, random seed, ID column, or NA if each person has one row.</p></li>
+<li><p><strong>Render split.qmd before you look at your outcome variable.</strong> It’s fine to read the dataset’s documentation and check variable names (you need the ID column name). Do not make summaries, tables or plots of the outcome in the full data.</p></li>
+<li><p>If each person has more than one row (e.g., trials, visits, waves), set the ID column. That keeps all of a person’s rows together, so no one appears in both the exploration sample and the holdout.</p></li>
+<li><p>Rendering creates <code>data/explore.csv</code>, <code>data/holdout.csv</code>, and <code>holdout_checksum.txt</code>. From here on, work only with <code>data/explore.csv</code>. Don’t open the holdout.</p></li>
+<li><p>At the top of wrangle.qmd, add one sentence: “I rendered split.qmd before examining the outcome variable.” This works on the honor system, and we take your word for it.</p></li>
+</ul>
+<p><strong>2. Timestamp (Zenodo)</strong></p>
+<ul>
+<li><p>Log in to zenodo.org, click New upload, and upload <strong>only</strong> <code>split.qmd</code> and <code>holdout_checksum.txt</code>. <strong>No data files.</strong></p></li>
+<li><p>Fill in the title and author, then click <strong>Publish</strong>. Saving a draft is not enough: only a published record gets a DOI. Published records can’t be edited, so check your files first.</p></li>
+<li><p>Copy the DOI into the README at the root of your project.</p></li>
+</ul>
+<p><em>Why:</em> the checksum is a fingerprint of your holdout file. If the holdout were ever re-drawn or changed, its fingerprint wouldn’t match. Zenodo’s date and DOI let anyone confirm the holdout hasn’t changed since you published. Because the data are public, this is a commitment, not proof that you never looked at the full dataset.</p>
+<p><strong>3. Audit (wrangle.qmd)</strong><br>
+</p>
+<p>Working in the exploration sample, check every variable you’ll use, including the outcome, for:</p>
+<ul>
+<li><p><strong>Range:</strong> are the minimum and maximum possible?</p></li>
+<li><p><strong>Missing-data codes:</strong> values like -9, 99 or 999 that mean “missing” but look like numbers.</p></li>
+<li><p><strong>Anything odd:</strong> duplicate IDs, unexpected categories, numbers stored as text, very skewed or nearly empty variables.</p></li>
+</ul>
+<p>Write up what you found: a short table or a sentence per variable will work. The audit is where you <em>find</em> problems. Wrangling is where you <em>fix</em> them.</p>
+<p><strong>4. Wrangle (wrangle.qmd)</strong><br>
+</p>
+<p>Each problem from your audit, and anything your research question needs, becomes a step. Give each step its own heading and one sentence on why you did it. Depending on your data, steps might include:</p>
+<ul>
+<li><p>Recoding missing-data codes to <code>NA</code></p></li>
+<li><p>Exclusions, recording how many people remain after each one</p></li>
+<li><p>Joining files (e.g., merging a demographics file with a responses file by ID)</p></li>
+<li><p>Aggregating trials to people (e.g., one mean reaction time per person instead of 200 rows)</p></li>
+<li><p>Reverse-scoring items</p></li>
+<li><p>Scale scores with a missing-item rule (e.g., “average the items if the person answered at least 80% of them; otherwise NA”)</p></li>
+<li><p>Turning numeric codes into labeled categories (1/2 → “control”/”treatment”)</p></li>
+</ul>
+<p>The Toolbox section at the end of the wrangle.qmd file has code to help.</p>
+<p><strong>5. Required outputs (end of wrangle.qmd)</strong><br>
+</p>
+<p>However you get there, wrangle.qmd must end with:</p>
+<ul>
+<li><p><strong>A check of every variable you created:</strong> e.g., a crosstab of each recoded variable against the original, the range of each new variable, and a few rows checked by hand for computed scores.</p></li>
+<li><p><strong>The saved analytic dataset</strong> in <code>data/processed/analytic.csv</code>.</p></li>
+<li><p><strong>A codebook</strong> for every variable in the analytic dataset (raw and created), with name, description, type, values or range, missing codes, and, for created variables, how it was made.</p></li>
+</ul>
+<p><strong>Submit:</strong> the rendered wrangle.qmd (Word Doc, on myCourses ) and your Zenodo DOI/URL. You don’t need to submit split.qmd separately because it’s on Zenodo.</p>
+<p><strong>Graded on</strong></p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 50%">
@@ -925,13 +983,13 @@ ul.task-list li input[type="checkbox"] {
 </colgroup>
 <thead>
 <tr class="header">
-<th>Graded on</th>
+<th>Criterion</th>
 <th>Points</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Split before outcomes were seen, seed recorded, split by person if needed; Zenodo record holds only the script and checksum</td>
+<td>Statement that the split was rendered before examining the outcome; seed recorded; split by ID if people have multiple rows; Zenodo record published with only split.qmd and the checksum; DOI in README</td>
 <td>6</td>
 </tr>
 <tr class="even">
@@ -939,15 +997,15 @@ ul.task-list li input[type="checkbox"] {
 <td>8</td>
 </tr>
 <tr class="odd">
-<td>Missing-data codes and exclusions handled in <code>wrangle.qmd</code>, each with a reason</td>
+<td>Missing-data codes and exclusions handled in wrangle.qmd, each with a reason and the n remaining after each exclusion</td>
 <td>8</td>
 </tr>
 <tr class="even">
-<td>Variables created correctly: whatever the question needs, e.g., scale scores with a missing-item rule, recodes, joined or aggregated variables</td>
+<td>Variables created correctly for the question (e.g., scale scores with a missing-item rule, recodes, joined or aggregated variables), each with a check; analytic dataset saved</td>
 <td>8</td>
 </tr>
 <tr class="odd">
-<td>Codebook covers every raw and created variable</td>
+<td>Codebook covers every variable in the analytic dataset</td>
 <td>5</td>
 </tr>
 </tbody>
